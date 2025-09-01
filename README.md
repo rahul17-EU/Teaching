@@ -8,4 +8,4 @@ In this notebook, I'll be teaching you how to:
 
 Each code cell is explained with markdown so you can follow along and understand every step.
 
-Let's get started!
+Let's get started by running the Jupyter Notebook 3.1. 
